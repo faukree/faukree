@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:12:13.251356+00:00",
+  "updated_at": "2026-11-28T14:17:43.105635+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -8,13 +8,13 @@
     "cheese": 0,
     "steamid": "76561198884425027",
     "avatar": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d.jpg",
-    "avatarmedium": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d_medium.jpg",
-    "avatarfull": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d_full.jpg",
     "profileurl": "https://steamcommunity.com/profiles/76561198884425027/",
     "last_login": "2025-12-05T03:36:21.045Z",
     "loccountrycode": "IL",
     "status": null,
     "fh_unavailable": false,
+    "avatarmedium": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d_medium.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d_full.jpg",
     "is_contributor": false,
     "is_subscriber": false,
     "mmr": 4893
