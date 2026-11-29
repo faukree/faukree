@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:49:35.634498+00:00",
+  "updated_at": "2026-11-29T19:35:22.612845+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -21,7 +21,7 @@
   },
   "mmr": 4893,
   "performance": {
-    "mmr_change_7d": -125,
+    "mmr_change_7d": -150,
     "mmr_change_30d": -125,
     "streak_type": "loss",
     "streak_count": 6
