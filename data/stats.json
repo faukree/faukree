@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:39:25.150281+00:00",
+  "updated_at": "2026-12-02T10:57:18.631455+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -17,9 +17,9 @@
     "avatarfull": "https://avatars.steamstatic.com/4baf01b924cd9b2b9fab48d08874c136d653fd8d_full.jpg",
     "is_contributor": false,
     "is_subscriber": false,
-    "mmr": 4893
+    "mmr": 4868
   },
-  "mmr": 4893,
+  "mmr": 4868,
   "performance": {
     "mmr_change_7d": 0,
     "mmr_change_30d": 0,
@@ -27,6 +27,167 @@
     "streak_count": 1
   },
   "matches": [
+    {
+      "match_id": 9113922194,
+      "hero_id": 85,
+      "hero_name": "Undying",
+      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
+      "win": false,
+      "kills": 6,
+      "deaths": 17,
+      "assists": 22,
+      "hero_damage": 22208,
+      "damage_per_min": 384,
+      "total_xp": 37739,
+      "xp_per_min": 652,
+      "gold": 525,
+      "gold_per_min": 401,
+      "duration": 3473,
+      "start_time": 1796175620,
+      "items": [
+        {
+          "id": 40,
+          "name": "Dust of Appearance",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
+        },
+        {
+          "id": 65,
+          "name": "Hand of Midas",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hand_of_midas.png"
+        },
+        {
+          "id": 98,
+          "name": "Orchid Malevolence",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png"
+        },
+        {
+          "id": 1,
+          "name": "Blink Dagger",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blink.png"
+        },
+        {
+          "id": 96,
+          "name": "Scythe of Vyse",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png"
+        },
+        {
+          "id": 180,
+          "name": "Arcane Boots",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png"
+        }
+      ],
+      "rating": 2.9,
+      "review_notes": [
+        "Много смертей. Стоит проверить позиционирование и опасные перемещения по карте."
+      ],
+      "mmr_after": 4868
+    },
+    {
+      "match_id": 9113898998,
+      "hero_id": 110,
+      "hero_name": "Phoenix",
+      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
+      "win": true,
+      "kills": 6,
+      "deaths": 8,
+      "assists": 15,
+      "hero_damage": 26078,
+      "damage_per_min": 757,
+      "total_xp": 20694,
+      "xp_per_min": 601,
+      "gold": 1327,
+      "gold_per_min": 404,
+      "duration": 2066,
+      "start_time": 1796172955,
+      "items": [
+        {
+          "id": 73,
+          "name": "Bracer",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bracer.png"
+        },
+        {
+          "id": 214,
+          "name": "Tranquil Boots",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tranquil_boots.png"
+        },
+        {
+          "id": 267,
+          "name": "Spirit Vessel",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spirit_vessel.png"
+        },
+        {
+          "id": 210,
+          "name": "Heaven's Halberd",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/heavens_halberd.png"
+        },
+        {
+          "id": 40,
+          "name": "Dust of Appearance",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
+        },
+        {
+          "id": 162,
+          "name": "Sange",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sange.png"
+        }
+      ],
+      "rating": 6.7,
+      "review_notes": [
+        "Смертей довольно много. Можно обратить внимание на моменты перед проигранными драками."
+      ],
+      "mmr_after": 4893
+    },
+    {
+      "match_id": 9112950655,
+      "hero_id": 21,
+      "hero_name": "Windranger",
+      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
+      "win": false,
+      "kills": 8,
+      "deaths": 9,
+      "assists": 13,
+      "hero_damage": 18056,
+      "damage_per_min": 475,
+      "total_xp": 27816,
+      "xp_per_min": 732,
+      "gold": 2118,
+      "gold_per_min": 329,
+      "duration": 2280,
+      "start_time": 1796119732,
+      "items": [
+        {
+          "id": 36,
+          "name": "Magic Wand",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/magic_wand.png"
+        },
+        {
+          "id": 42,
+          "name": "Observer Ward",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png"
+        },
+        {
+          "id": 102,
+          "name": "Force Staff",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png"
+        },
+        {
+          "id": 100,
+          "name": "Eul's Scepter of Divinity",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png"
+        },
+        {
+          "id": 180,
+          "name": "Arcane Boots",
+          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png"
+        }
+      ],
+      "rating": 5.2,
+      "review_notes": [
+        "Смертей довольно много. Можно обратить внимание на моменты перед проигранными драками.",
+        "Низкий GPM. Проверь фарм, свободные линии и сбор ресурсов между драками."
+      ],
+      "mmr_after": 4868
+    },
     {
       "match_id": 9111453054,
       "hero_id": 71,
@@ -937,162 +1098,6 @@
         "Смертей довольно много. Можно обратить внимание на моменты перед проигранными драками."
       ],
       "mmr_after": 5193
-    },
-    {
-      "match_id": 9098496469,
-      "hero_id": 5,
-      "hero_name": "Crystal Maiden",
-      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "win": true,
-      "kills": 1,
-      "deaths": 7,
-      "assists": 21,
-      "hero_damage": 14750,
-      "damage_per_min": 418,
-      "total_xp": 21628,
-      "xp_per_min": 613,
-      "gold": 2245,
-      "gold_per_min": 374,
-      "duration": 2117,
-      "start_time": 1795202125,
-      "items": [
-        {
-          "id": 180,
-          "name": "Arcane Boots",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png"
-        },
-        {
-          "id": 40,
-          "name": "Dust of Appearance",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
-        },
-        {
-          "id": 267,
-          "name": "Spirit Vessel",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spirit_vessel.png"
-        },
-        {
-          "id": 1,
-          "name": "Blink Dagger",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blink.png"
-        },
-        {
-          "id": 218,
-          "name": "Observer and Sentry Wards",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png"
-        },
-        {
-          "id": 188,
-          "name": "Smoke of Deceit",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png"
-        }
-      ],
-      "rating": 6.9,
-      "review_notes": [
-        "Смертей довольно много. Можно обратить внимание на моменты перед проигранными драками."
-      ],
-      "mmr_after": 5168
-    },
-    {
-      "match_id": 9098368823,
-      "hero_id": 31,
-      "hero_name": "Lich",
-      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "win": false,
-      "kills": 4,
-      "deaths": 13,
-      "assists": 28,
-      "hero_damage": 33683,
-      "damage_per_min": 643,
-      "total_xp": 38526,
-      "xp_per_min": 735,
-      "gold": 885,
-      "gold_per_min": 384,
-      "duration": 3145,
-      "start_time": 1795196774,
-      "items": [
-        {
-          "id": 214,
-          "name": "Tranquil Boots",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tranquil_boots.png"
-        },
-        {
-          "id": 40,
-          "name": "Dust of Appearance",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
-        },
-        {
-          "id": 254,
-          "name": "Glimmer Cape",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png"
-        },
-        {
-          "id": 1,
-          "name": "Blink Dagger",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blink.png"
-        },
-        {
-          "id": 110,
-          "name": "Refresher Orb",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/refresher.png"
-        },
-        {
-          "id": 108,
-          "name": "Aghanim's Scepter",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png"
-        }
-      ],
-      "rating": 4.6,
-      "review_notes": [
-        "Много смертей. Стоит проверить позиционирование и опасные перемещения по карте."
-      ],
-      "mmr_after": 5143
-    },
-    {
-      "match_id": 9096970737,
-      "hero_id": 87,
-      "hero_name": "Disruptor",
-      "hero_icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/disruptor.png",
-      "win": false,
-      "kills": 1,
-      "deaths": 11,
-      "assists": 27,
-      "hero_damage": 19027,
-      "damage_per_min": 391,
-      "total_xp": 27564,
-      "xp_per_min": 566,
-      "gold": 2981,
-      "gold_per_min": 288,
-      "duration": 2922,
-      "start_time": 1795107404,
-      "items": [
-        {
-          "id": 108,
-          "name": "Aghanim's Scepter",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png"
-        },
-        {
-          "id": 180,
-          "name": "Arcane Boots",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png"
-        },
-        {
-          "id": 1,
-          "name": "Blink Dagger",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blink.png"
-        },
-        {
-          "id": 40,
-          "name": "Dust of Appearance",
-          "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
-        }
-      ],
-      "rating": 4.4,
-      "review_notes": [
-        "Много смертей. Стоит проверить позиционирование и опасные перемещения по карте.",
-        "Низкий GPM. Проверь фарм, свободные линии и сбор ресурсов между драками."
-      ],
-      "mmr_after": 5168
     }
   ],
   "top_heroes": [
@@ -1106,15 +1111,6 @@
       "kda": "—"
     },
     {
-      "name": "Undying",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 81,
-      "wins": 49,
-      "winrate": 60.5,
-      "score": 58.42,
-      "kda": 4.0
-    },
-    {
       "name": "Kunkka",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png",
       "games": 43,
@@ -1124,13 +1120,22 @@
       "kda": "—"
     },
     {
+      "name": "Undying",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
+      "games": 82,
+      "wins": 49,
+      "winrate": 59.8,
+      "score": 57.84,
+      "kda": 2.4
+    },
+    {
       "name": "Phoenix",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 125,
-      "wins": 74,
-      "winrate": 59.2,
-      "score": 57.93,
-      "kda": "—"
+      "games": 126,
+      "wins": 75,
+      "winrate": 59.5,
+      "score": 58.22,
+      "kda": 2.62
     },
     {
       "name": "Zeus",
@@ -1175,7 +1180,7 @@
       "wins": 81,
       "winrate": 56.2,
       "score": 55.49,
-      "kda": 2.41
+      "kda": 2.39
     },
     {
       "name": "Disruptor",
@@ -1184,7 +1189,7 @@
       "wins": 24,
       "winrate": 55.8,
       "score": 53.97,
-      "kda": 2.55
+      "kda": "—"
     },
     {
       "name": "Leshrac",
@@ -1202,7 +1207,7 @@
       "wins": 61,
       "winrate": 55.0,
       "score": 54.2,
-      "kda": 4.43
+      "kda": 5.71
     },
     {
       "name": "Bane",
@@ -1265,6 +1270,37 @@
       ]
     },
     {
+      "hero_id": 110,
+      "name": "Phoenix",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
+      "games": 7,
+      "wins": 6,
+      "losses": 1,
+      "winrate": 85.7,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794661827
+        },
+        {
+          "win": true,
+          "start_time": 1794940845
+        },
+        {
+          "win": true,
+          "start_time": 1795012566
+        },
+        {
+          "win": true,
+          "start_time": 1795095165
+        },
+        {
+          "win": true,
+          "start_time": 1796172955
+        }
+      ]
+    },
+    {
       "hero_id": 21,
       "name": "Windranger",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
@@ -1273,10 +1309,6 @@
       "losses": 5,
       "winrate": 54.5,
       "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794937534
-        },
         {
           "win": false,
           "start_time": 1794991880
@@ -1292,6 +1324,10 @@
         {
           "win": false,
           "start_time": 1795386268
+        },
+        {
+          "win": false,
+          "start_time": 1796119732
         }
       ]
     },
@@ -1327,49 +1363,14 @@
       ]
     },
     {
-      "hero_id": 110,
-      "name": "Phoenix",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 6,
-      "wins": 5,
-      "losses": 1,
-      "winrate": 83.3,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794623651
-        },
-        {
-          "win": true,
-          "start_time": 1794661827
-        },
-        {
-          "win": true,
-          "start_time": 1794940845
-        },
-        {
-          "win": true,
-          "start_time": 1795012566
-        },
-        {
-          "win": true,
-          "start_time": 1795095165
-        }
-      ]
-    },
-    {
       "hero_id": 85,
       "name": "Undying",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 5,
+      "games": 6,
       "wins": 4,
-      "losses": 1,
-      "winrate": 80.0,
+      "losses": 2,
+      "winrate": 66.7,
       "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794615102
-        },
         {
           "win": false,
           "start_time": 1794626651
@@ -1385,37 +1386,10 @@
         {
           "win": true,
           "start_time": 1796006419
-        }
-      ]
-    },
-    {
-      "hero_id": 9,
-      "name": "Mirana",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
-      "games": 5,
-      "wins": 3,
-      "losses": 2,
-      "winrate": 60.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794171890
         },
         {
           "win": false,
-          "start_time": 1794294161
-        },
-        {
-          "win": true,
-          "start_time": 1794719271
-        },
-        {
-          "win": true,
-          "start_time": 1794930614
-        },
-        {
-          "win": false,
-          "start_time": 1795079204
+          "start_time": 1796175620
         }
       ]
     },
@@ -1485,6 +1459,33 @@
         {
           "win": true,
           "start_time": 1795030706
+        }
+      ]
+    },
+    {
+      "hero_id": 9,
+      "name": "Mirana",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
+      "games": 4,
+      "wins": 2,
+      "losses": 2,
+      "winrate": 50.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1794294161
+        },
+        {
+          "win": true,
+          "start_time": 1794719271
+        },
+        {
+          "win": true,
+          "start_time": 1794930614
+        },
+        {
+          "win": false,
+          "start_time": 1795079204
         }
       ]
     },
@@ -1560,25 +1561,6 @@
         {
           "win": true,
           "start_time": 1794279946
-        }
-      ]
-    },
-    {
-      "hero_id": 86,
-      "name": "Rubick",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/rubick.png",
-      "games": 2,
-      "wins": 1,
-      "losses": 1,
-      "winrate": 50.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794173956
-        },
-        {
-          "win": false,
-          "start_time": 1794739821
         }
       ]
     },
@@ -1817,6 +1799,21 @@
         {
           "win": false,
           "start_time": 1795002646
+        }
+      ]
+    },
+    {
+      "hero_id": 86,
+      "name": "Rubick",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/rubick.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1794739821
         }
       ]
     },
@@ -2234,6 +2231,9 @@
     "9103024659",
     "9103073883",
     "9111434639",
-    "9111453054"
+    "9111453054",
+    "9112950655",
+    "9113898998",
+    "9113922194"
   ]
 }
