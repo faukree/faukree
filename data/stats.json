@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:21:42.976767+00:00",
+  "updated_at": "2026-12-09T06:55:28.761984+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1273,10 +1273,10 @@
       "hero_id": 110,
       "name": "Phoenix",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 7,
+      "games": 6,
       "wins": 6,
-      "losses": 1,
-      "winrate": 85.7,
+      "losses": 0,
+      "winrate": 100.0,
       "recent_results": [
         {
           "win": true,
@@ -1440,29 +1440,6 @@
       ]
     },
     {
-      "hero_id": 22,
-      "name": "Zeus",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
-      "games": 3,
-      "wins": 2,
-      "losses": 1,
-      "winrate": 66.7,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794179931
-        },
-        {
-          "win": false,
-          "start_time": 1794561002
-        },
-        {
-          "win": true,
-          "start_time": 1795030706
-        }
-      ]
-    },
-    {
       "hero_id": 9,
       "name": "Mirana",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
@@ -1561,6 +1538,25 @@
         {
           "win": true,
           "start_time": 1794279946
+        }
+      ]
+    },
+    {
+      "hero_id": 22,
+      "name": "Zeus",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "winrate": 50.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1794561002
+        },
+        {
+          "win": true,
+          "start_time": 1795030706
         }
       ]
     },
@@ -1889,36 +1885,6 @@
         {
           "win": false,
           "start_time": 1794541462
-        }
-      ]
-    },
-    {
-      "hero_id": 74,
-      "name": "Invoker",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794190201
-        }
-      ]
-    },
-    {
-      "hero_id": 128,
-      "name": "Snapfire",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794182256
         }
       ]
     },
