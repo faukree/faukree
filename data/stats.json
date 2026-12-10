@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:57:18.512168+00:00",
+  "updated_at": "2026-12-10T10:10:04.781489+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1335,10 +1335,10 @@
       "hero_id": 31,
       "name": "Lich",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 12,
-      "wins": 6,
+      "games": 11,
+      "wins": 5,
       "losses": 6,
-      "winrate": 50.0,
+      "winrate": 45.5,
       "recent_results": [
         {
           "win": false,
@@ -1394,6 +1394,25 @@
       ]
     },
     {
+      "hero_id": 101,
+      "name": "Skywrath Mage",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "winrate": 100.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794932564
+        },
+        {
+          "win": true,
+          "start_time": 1795088599
+        }
+      ]
+    },
+    {
       "hero_id": 26,
       "name": "Lion",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lion.png",
@@ -1417,41 +1436,14 @@
       ]
     },
     {
-      "hero_id": 101,
-      "name": "Skywrath Mage",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png",
+      "hero_id": 9,
+      "name": "Mirana",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
       "games": 3,
       "wins": 2,
       "losses": 1,
       "winrate": 66.7,
       "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794297431
-        },
-        {
-          "win": true,
-          "start_time": 1794932564
-        },
-        {
-          "win": true,
-          "start_time": 1795088599
-        }
-      ]
-    },
-    {
-      "hero_id": 9,
-      "name": "Mirana",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
-      "games": 4,
-      "wins": 2,
-      "losses": 2,
-      "winrate": 50.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794294161
-        },
         {
           "win": true,
           "start_time": 1794719271
@@ -1527,21 +1519,6 @@
       ]
     },
     {
-      "hero_id": 102,
-      "name": "Abaddon",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/abaddon.png",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794279946
-        }
-      ]
-    },
-    {
       "hero_id": 22,
       "name": "Zeus",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
@@ -1599,29 +1576,6 @@
         {
           "win": false,
           "start_time": 1795383259
-        }
-      ]
-    },
-    {
-      "hero_id": 20,
-      "name": "Vengeful Spirit",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png",
-      "games": 3,
-      "wins": 1,
-      "losses": 2,
-      "winrate": 33.3,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794288576
-        },
-        {
-          "win": false,
-          "start_time": 1794924730
-        },
-        {
-          "win": false,
-          "start_time": 1795366170
         }
       ]
     },
@@ -1814,6 +1768,21 @@
       ]
     },
     {
+      "hero_id": 68,
+      "name": "Ancient Apparition",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ancient_apparition.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1794712051
+        }
+      ]
+    },
+    {
       "hero_id": 19,
       "name": "Tiny",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/tiny.png",
@@ -1889,6 +1858,25 @@
       ]
     },
     {
+      "hero_id": 20,
+      "name": "Vengeful Spirit",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png",
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1794924730
+        },
+        {
+          "win": false,
+          "start_time": 1795366170
+        }
+      ]
+    },
+    {
       "hero_id": 87,
       "name": "Disruptor",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/disruptor.png",
@@ -1942,25 +1930,6 @@
         {
           "win": false,
           "start_time": 1795102529
-        }
-      ]
-    },
-    {
-      "hero_id": 68,
-      "name": "Ancient Apparition",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ancient_apparition.png",
-      "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794291186
-        },
-        {
-          "win": false,
-          "start_time": 1794712051
         }
       ]
     }
