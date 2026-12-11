@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:10:04.781489+00:00",
+  "updated_at": "2026-12-11T03:23:13.266940+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1239,37 +1239,6 @@
   ],
   "recent_heroes_30d": [
     {
-      "hero_id": 5,
-      "name": "Crystal Maiden",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "games": 9,
-      "wins": 7,
-      "losses": 2,
-      "winrate": 77.8,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794994682
-        },
-        {
-          "win": true,
-          "start_time": 1795019562
-        },
-        {
-          "win": true,
-          "start_time": 1795099739
-        },
-        {
-          "win": true,
-          "start_time": 1795202125
-        },
-        {
-          "win": false,
-          "start_time": 1795209910
-        }
-      ]
-    },
-    {
       "hero_id": 110,
       "name": "Phoenix",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
@@ -1297,6 +1266,37 @@
         {
           "win": true,
           "start_time": 1796172955
+        }
+      ]
+    },
+    {
+      "hero_id": 5,
+      "name": "Crystal Maiden",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
+      "games": 8,
+      "wins": 6,
+      "losses": 2,
+      "winrate": 75.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794994682
+        },
+        {
+          "win": true,
+          "start_time": 1795019562
+        },
+        {
+          "win": true,
+          "start_time": 1795099739
+        },
+        {
+          "win": true,
+          "start_time": 1795202125
+        },
+        {
+          "win": false,
+          "start_time": 1795209910
         }
       ]
     },
@@ -1678,6 +1678,21 @@
       ]
     },
     {
+      "hero_id": 37,
+      "name": "Warlock",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/warlock.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795104628
+        }
+      ]
+    },
+    {
       "hero_id": 72,
       "name": "Gyrocopter",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
@@ -1892,25 +1907,6 @@
         {
           "win": false,
           "start_time": 1795107404
-        }
-      ]
-    },
-    {
-      "hero_id": 37,
-      "name": "Warlock",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/warlock.png",
-      "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794350506
-        },
-        {
-          "win": false,
-          "start_time": 1795104628
         }
       ]
     },
