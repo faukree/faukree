@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:56:45.624580+00:00",
+  "updated_at": "2026-12-12T10:25:08.324933+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1519,6 +1519,21 @@
       ]
     },
     {
+      "hero_id": 64,
+      "name": "Jakiro",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/jakiro.png",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "winrate": 100.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794565618
+        }
+      ]
+    },
+    {
       "hero_id": 22,
       "name": "Zeus",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
@@ -1534,25 +1549,6 @@
         {
           "win": true,
           "start_time": 1795030706
-        }
-      ]
-    },
-    {
-      "hero_id": 64,
-      "name": "Jakiro",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/jakiro.png",
-      "games": 2,
-      "wins": 1,
-      "losses": 1,
-      "winrate": 50.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794440912
-        },
-        {
-          "win": true,
-          "start_time": 1794565618
         }
       ]
     },
