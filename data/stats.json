@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:54:48.312928+00:00",
+  "updated_at": "2026-12-14T06:01:02.144131+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1242,8 +1242,8 @@
       "hero_id": 110,
       "name": "Phoenix",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 6,
-      "wins": 6,
+      "games": 5,
+      "wins": 5,
       "losses": 0,
       "winrate": 100.0,
       "recent_results": [
@@ -1273,10 +1273,10 @@
       "hero_id": 5,
       "name": "Crystal Maiden",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "games": 8,
-      "wins": 6,
+      "games": 7,
+      "wins": 5,
       "losses": 2,
-      "winrate": 75.0,
+      "winrate": 71.4,
       "recent_results": [
         {
           "win": true,
@@ -1297,37 +1297,6 @@
         {
           "win": false,
           "start_time": 1795209910
-        }
-      ]
-    },
-    {
-      "hero_id": 85,
-      "name": "Undying",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 6,
-      "wins": 4,
-      "losses": 2,
-      "winrate": 66.7,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794626651
-        },
-        {
-          "win": true,
-          "start_time": 1794664827
-        },
-        {
-          "win": true,
-          "start_time": 1795025801
-        },
-        {
-          "win": true,
-          "start_time": 1796006419
-        },
-        {
-          "win": false,
-          "start_time": 1796175620
         }
       ]
     },
@@ -1363,13 +1332,40 @@
       ]
     },
     {
+      "hero_id": 85,
+      "name": "Undying",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
+      "games": 4,
+      "wins": 3,
+      "losses": 1,
+      "winrate": 75.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794664827
+        },
+        {
+          "win": true,
+          "start_time": 1795025801
+        },
+        {
+          "win": true,
+          "start_time": 1796006419
+        },
+        {
+          "win": false,
+          "start_time": 1796175620
+        }
+      ]
+    },
+    {
       "hero_id": 21,
       "name": "Windranger",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
-      "games": 8,
+      "games": 7,
       "wins": 3,
-      "losses": 5,
-      "winrate": 37.5,
+      "losses": 4,
+      "winrate": 42.9,
       "recent_results": [
         {
           "win": false,
@@ -1628,6 +1624,21 @@
       ]
     },
     {
+      "hero_id": 33,
+      "name": "Enigma",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795102529
+        }
+      ]
+    },
+    {
       "hero_id": 72,
       "name": "Gyrocopter",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
@@ -1763,21 +1774,6 @@
       ]
     },
     {
-      "hero_id": 90,
-      "name": "Keeper of the Light",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/keeper_of_the_light.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794630756
-        }
-      ]
-    },
-    {
       "hero_id": 20,
       "name": "Vengeful Spirit",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png",
@@ -1812,25 +1808,6 @@
         {
           "win": false,
           "start_time": 1795107404
-        }
-      ]
-    },
-    {
-      "hero_id": 33,
-      "name": "Enigma",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
-      "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794617402
-        },
-        {
-          "win": false,
-          "start_time": 1795102529
         }
       ]
     },
