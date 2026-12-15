@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:01:02.144131+00:00",
+  "updated_at": "2026-12-15T01:24:20.614804+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1239,37 +1239,6 @@
   ],
   "recent_heroes_30d": [
     {
-      "hero_id": 110,
-      "name": "Phoenix",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 5,
-      "wins": 5,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794661827
-        },
-        {
-          "win": true,
-          "start_time": 1794940845
-        },
-        {
-          "win": true,
-          "start_time": 1795012566
-        },
-        {
-          "win": true,
-          "start_time": 1795095165
-        },
-        {
-          "win": true,
-          "start_time": 1796172955
-        }
-      ]
-    },
-    {
       "hero_id": 5,
       "name": "Crystal Maiden",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
@@ -1301,13 +1270,40 @@
       ]
     },
     {
+      "hero_id": 110,
+      "name": "Phoenix",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
+      "games": 4,
+      "wins": 4,
+      "losses": 0,
+      "winrate": 100.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1794940845
+        },
+        {
+          "win": true,
+          "start_time": 1795012566
+        },
+        {
+          "win": true,
+          "start_time": 1795095165
+        },
+        {
+          "win": true,
+          "start_time": 1796172955
+        }
+      ]
+    },
+    {
       "hero_id": 31,
       "name": "Lich",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 10,
+      "games": 9,
       "wins": 4,
-      "losses": 6,
-      "winrate": 40.0,
+      "losses": 5,
+      "winrate": 44.4,
       "recent_results": [
         {
           "win": false,
@@ -1328,33 +1324,6 @@
         {
           "win": false,
           "start_time": 1795466716
-        }
-      ]
-    },
-    {
-      "hero_id": 85,
-      "name": "Undying",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 4,
-      "wins": 3,
-      "losses": 1,
-      "winrate": 75.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794664827
-        },
-        {
-          "win": true,
-          "start_time": 1795025801
-        },
-        {
-          "win": true,
-          "start_time": 1796006419
-        },
-        {
-          "win": false,
-          "start_time": 1796175620
         }
       ]
     },
@@ -1405,6 +1374,29 @@
         {
           "win": true,
           "start_time": 1795088599
+        }
+      ]
+    },
+    {
+      "hero_id": 85,
+      "name": "Undying",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "winrate": 66.7,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1795025801
+        },
+        {
+          "win": true,
+          "start_time": 1796006419
+        },
+        {
+          "win": false,
+          "start_time": 1796175620
         }
       ]
     },
@@ -1740,36 +1732,6 @@
         {
           "win": false,
           "start_time": 1794712051
-        }
-      ]
-    },
-    {
-      "hero_id": 19,
-      "name": "Tiny",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/tiny.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794669667
-        }
-      ]
-    },
-    {
-      "hero_id": 30,
-      "name": "Witch Doctor",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/witch_doctor.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794667288
         }
       ]
     },
