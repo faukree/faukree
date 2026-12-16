@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:20:15.392818+00:00",
+  "updated_at": "2026-12-16T19:31:19.646758+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1442,21 +1442,6 @@
         {
           "win": true,
           "start_time": 1795030706
-        }
-      ]
-    },
-    {
-      "hero_id": 3,
-      "name": "Bane",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bane.png",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794837246
         }
       ]
     },
