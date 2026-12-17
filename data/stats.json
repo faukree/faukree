@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:19:00.840637+00:00",
+  "updated_at": "2026-12-17T19:07:34.456603+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1239,33 +1239,6 @@
   ],
   "recent_heroes_30d": [
     {
-      "hero_id": 110,
-      "name": "Phoenix",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 4,
-      "wins": 4,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794940845
-        },
-        {
-          "win": true,
-          "start_time": 1795012566
-        },
-        {
-          "win": true,
-          "start_time": 1795095165
-        },
-        {
-          "win": true,
-          "start_time": 1796172955
-        }
-      ]
-    },
-    {
       "hero_id": 5,
       "name": "Crystal Maiden",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
@@ -1328,52 +1301,25 @@
       ]
     },
     {
-      "hero_id": 21,
-      "name": "Windranger",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
-      "games": 7,
+      "hero_id": 110,
+      "name": "Phoenix",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
+      "games": 3,
       "wins": 3,
-      "losses": 4,
-      "winrate": 42.9,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794991880
-        },
-        {
-          "win": true,
-          "start_time": 1795097660
-        },
-        {
-          "win": false,
-          "start_time": 1795291403
-        },
-        {
-          "win": false,
-          "start_time": 1795386268
-        },
-        {
-          "win": false,
-          "start_time": 1796119732
-        }
-      ]
-    },
-    {
-      "hero_id": 101,
-      "name": "Skywrath Mage",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png",
-      "games": 2,
-      "wins": 2,
       "losses": 0,
       "winrate": 100.0,
       "recent_results": [
         {
           "win": true,
-          "start_time": 1794932564
+          "start_time": 1795012566
         },
         {
           "win": true,
-          "start_time": 1795088599
+          "start_time": 1795095165
+        },
+        {
+          "win": true,
+          "start_time": 1796172955
         }
       ]
     },
@@ -1416,6 +1362,21 @@
       ]
     },
     {
+      "hero_id": 101,
+      "name": "Skywrath Mage",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "winrate": 100.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1795088599
+        }
+      ]
+    },
+    {
       "hero_id": 50,
       "name": "Dazzle",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png",
@@ -1446,21 +1407,33 @@
       ]
     },
     {
-      "hero_id": 9,
-      "name": "Mirana",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
-      "games": 2,
+      "hero_id": 21,
+      "name": "Windranger",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
+      "games": 5,
       "wins": 1,
-      "losses": 1,
-      "winrate": 50.0,
+      "losses": 4,
+      "winrate": 20.0,
       "recent_results": [
         {
+          "win": false,
+          "start_time": 1794991880
+        },
+        {
           "win": true,
-          "start_time": 1794930614
+          "start_time": 1795097660
         },
         {
           "win": false,
-          "start_time": 1795079204
+          "start_time": 1795291403
+        },
+        {
+          "win": false,
+          "start_time": 1795386268
+        },
+        {
+          "win": false,
+          "start_time": 1796119732
         }
       ]
     },
@@ -1626,6 +1599,21 @@
         {
           "win": false,
           "start_time": 1795092343
+        }
+      ]
+    },
+    {
+      "hero_id": 9,
+      "name": "Mirana",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795079204
         }
       ]
     },
