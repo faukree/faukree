@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:21:35.624809+00:00",
+  "updated_at": "2026-12-18T14:12:04.674556+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1239,68 +1239,6 @@
   ],
   "recent_heroes_30d": [
     {
-      "hero_id": 5,
-      "name": "Crystal Maiden",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "games": 5,
-      "wins": 4,
-      "losses": 1,
-      "winrate": 80.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1794994682
-        },
-        {
-          "win": true,
-          "start_time": 1795019562
-        },
-        {
-          "win": true,
-          "start_time": 1795099739
-        },
-        {
-          "win": true,
-          "start_time": 1795202125
-        },
-        {
-          "win": false,
-          "start_time": 1795209910
-        }
-      ]
-    },
-    {
-      "hero_id": 31,
-      "name": "Lich",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 8,
-      "wins": 4,
-      "losses": 4,
-      "winrate": 50.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795196774
-        },
-        {
-          "win": true,
-          "start_time": 1795204704
-        },
-        {
-          "win": false,
-          "start_time": 1795207575
-        },
-        {
-          "win": false,
-          "start_time": 1795349040
-        },
-        {
-          "win": false,
-          "start_time": 1795466716
-        }
-      ]
-    },
-    {
       "hero_id": 110,
       "name": "Phoenix",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
@@ -1324,6 +1262,33 @@
       ]
     },
     {
+      "hero_id": 5,
+      "name": "Crystal Maiden",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
+      "games": 4,
+      "wins": 3,
+      "losses": 1,
+      "winrate": 75.0,
+      "recent_results": [
+        {
+          "win": true,
+          "start_time": 1795019562
+        },
+        {
+          "win": true,
+          "start_time": 1795099739
+        },
+        {
+          "win": true,
+          "start_time": 1795202125
+        },
+        {
+          "win": false,
+          "start_time": 1795209910
+        }
+      ]
+    },
+    {
       "hero_id": 85,
       "name": "Undying",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
@@ -1343,6 +1308,37 @@
         {
           "win": false,
           "start_time": 1796175620
+        }
+      ]
+    },
+    {
+      "hero_id": 31,
+      "name": "Lich",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
+      "games": 6,
+      "wins": 2,
+      "losses": 4,
+      "winrate": 33.3,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795196774
+        },
+        {
+          "win": true,
+          "start_time": 1795204704
+        },
+        {
+          "win": false,
+          "start_time": 1795207575
+        },
+        {
+          "win": false,
+          "start_time": 1795349040
+        },
+        {
+          "win": false,
+          "start_time": 1795466716
         }
       ]
     },
@@ -1410,15 +1406,11 @@
       "hero_id": 21,
       "name": "Windranger",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
-      "games": 5,
+      "games": 4,
       "wins": 1,
-      "losses": 4,
-      "winrate": 20.0,
+      "losses": 3,
+      "winrate": 25.0,
       "recent_results": [
-        {
-          "win": false,
-          "start_time": 1794991880
-        },
         {
           "win": true,
           "start_time": 1795097660
@@ -1644,51 +1636,6 @@
         {
           "win": false,
           "start_time": 1795016137
-        }
-      ]
-    },
-    {
-      "hero_id": 131,
-      "name": "Ring Master",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ringmaster.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795007387
-        }
-      ]
-    },
-    {
-      "hero_id": 103,
-      "name": "Elder Titan",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/elder_titan.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795004791
-        }
-      ]
-    },
-    {
-      "hero_id": 112,
-      "name": "Winter Wyvern",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/winter_wyvern.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795002646
         }
       ]
     },
