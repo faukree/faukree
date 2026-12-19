@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:00:41.379725+00:00",
+  "updated_at": "2026-12-19T13:03:30.931353+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1281,37 +1281,6 @@
       ]
     },
     {
-      "hero_id": 31,
-      "name": "Lich",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 6,
-      "wins": 2,
-      "losses": 4,
-      "winrate": 33.3,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795196774
-        },
-        {
-          "win": true,
-          "start_time": 1795204704
-        },
-        {
-          "win": false,
-          "start_time": 1795207575
-        },
-        {
-          "win": false,
-          "start_time": 1795349040
-        },
-        {
-          "win": false,
-          "start_time": 1795466716
-        }
-      ]
-    },
-    {
       "hero_id": 28,
       "name": "Slardar",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slardar.png",
@@ -1323,36 +1292,6 @@
         {
           "win": true,
           "start_time": 1795373490
-        }
-      ]
-    },
-    {
-      "hero_id": 101,
-      "name": "Skywrath Mage",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1795088599
-        }
-      ]
-    },
-    {
-      "hero_id": 50,
-      "name": "Dazzle",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1795086394
         }
       ]
     },
@@ -1399,6 +1338,37 @@
         {
           "win": false,
           "start_time": 1796119732
+        }
+      ]
+    },
+    {
+      "hero_id": 31,
+      "name": "Lich",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
+      "games": 5,
+      "wins": 1,
+      "losses": 4,
+      "winrate": 20.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795196774
+        },
+        {
+          "win": true,
+          "start_time": 1795204704
+        },
+        {
+          "win": false,
+          "start_time": 1795207575
+        },
+        {
+          "win": false,
+          "start_time": 1795349040
+        },
+        {
+          "win": false,
+          "start_time": 1795466716
         }
       ]
     },
@@ -1564,36 +1534,6 @@
         {
           "win": false,
           "start_time": 1795102529
-        }
-      ]
-    },
-    {
-      "hero_id": 121,
-      "name": "Grimstroke",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/grimstroke.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795092343
-        }
-      ]
-    },
-    {
-      "hero_id": 9,
-      "name": "Mirana",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795079204
         }
       ]
     }
