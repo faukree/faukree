@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:05:50.782507+00:00",
+  "updated_at": "2026-12-20T18:15:59.028350+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1310,15 +1310,11 @@
       "hero_id": 31,
       "name": "Lich",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 5,
+      "games": 4,
       "wins": 1,
-      "losses": 4,
-      "winrate": 20.0,
+      "losses": 3,
+      "winrate": 25.0,
       "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795196774
-        },
         {
           "win": true,
           "start_time": 1795204704
