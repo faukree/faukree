@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:15:59.028350+00:00",
+  "updated_at": "2026-12-20T21:42:24.456296+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1288,52 +1288,6 @@
       ]
     },
     {
-      "hero_id": 5,
-      "name": "Crystal Maiden",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "games": 2,
-      "wins": 1,
-      "losses": 1,
-      "winrate": 50.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1795202125
-        },
-        {
-          "win": false,
-          "start_time": 1795209910
-        }
-      ]
-    },
-    {
-      "hero_id": 31,
-      "name": "Lich",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 4,
-      "wins": 1,
-      "losses": 3,
-      "winrate": 25.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1795204704
-        },
-        {
-          "win": false,
-          "start_time": 1795207575
-        },
-        {
-          "win": false,
-          "start_time": 1795349040
-        },
-        {
-          "win": false,
-          "start_time": 1795466716
-        }
-      ]
-    },
-    {
       "hero_id": 71,
       "name": "Spirit Breaker",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
@@ -1450,6 +1404,25 @@
         {
           "win": false,
           "start_time": 1795288712
+        }
+      ]
+    },
+    {
+      "hero_id": 31,
+      "name": "Lich",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795349040
+        },
+        {
+          "win": false,
+          "start_time": 1795466716
         }
       ]
     },
