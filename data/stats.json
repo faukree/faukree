@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:56:50.866766+00:00",
+  "updated_at": "2026-12-21T22:49:54.387699+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1393,17 +1393,21 @@
       ]
     },
     {
-      "hero_id": 26,
-      "name": "Lion",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lion.png",
-      "games": 1,
+      "hero_id": 21,
+      "name": "Windranger",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
+      "games": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "winrate": 0.0,
       "recent_results": [
         {
           "win": false,
-          "start_time": 1795288712
+          "start_time": 1795386268
+        },
+        {
+          "win": false,
+          "start_time": 1796119732
         }
       ]
     },
@@ -1423,29 +1427,6 @@
         {
           "win": false,
           "start_time": 1795466716
-        }
-      ]
-    },
-    {
-      "hero_id": 21,
-      "name": "Windranger",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
-      "games": 3,
-      "wins": 0,
-      "losses": 3,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795291403
-        },
-        {
-          "win": false,
-          "start_time": 1795386268
-        },
-        {
-          "win": false,
-          "start_time": 1796119732
         }
       ]
     }
