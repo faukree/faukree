@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:44:14.925547+00:00",
+  "updated_at": "2026-12-22T17:43:12.476193+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1303,6 +1303,21 @@
       ]
     },
     {
+      "hero_id": 31,
+      "name": "Lich",
+      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "winrate": 0.0,
+      "recent_results": [
+        {
+          "win": false,
+          "start_time": 1795466716
+        }
+      ]
+    },
+    {
       "hero_id": 49,
       "name": "Dragon Knight",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dragon_knight.png",
@@ -1378,21 +1393,6 @@
       ]
     },
     {
-      "hero_id": 20,
-      "name": "Vengeful Spirit",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795366170
-        }
-      ]
-    },
-    {
       "hero_id": 21,
       "name": "Windranger",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
@@ -1408,25 +1408,6 @@
         {
           "win": false,
           "start_time": 1796119732
-        }
-      ]
-    },
-    {
-      "hero_id": 31,
-      "name": "Lich",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795349040
-        },
-        {
-          "win": false,
-          "start_time": 1795466716
         }
       ]
     }
