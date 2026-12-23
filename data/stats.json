@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:41:10.780087+00:00",
+  "updated_at": "2026-12-23T21:38:06.851281+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1299,36 +1299,6 @@
         {
           "win": false,
           "start_time": 1796008454
-        }
-      ]
-    },
-    {
-      "hero_id": 31,
-      "name": "Lich",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795466716
-        }
-      ]
-    },
-    {
-      "hero_id": 49,
-      "name": "Dragon Knight",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dragon_knight.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1795463844
         }
       ]
     }
