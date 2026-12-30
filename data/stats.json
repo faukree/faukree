@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:18:59.382553+00:00",
+  "updated_at": "2026-12-30T06:50:23.535764+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1257,15 +1257,11 @@
       "hero_id": 85,
       "name": "Undying",
       "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 2,
-      "wins": 1,
+      "games": 1,
+      "wins": 0,
       "losses": 1,
-      "winrate": 50.0,
+      "winrate": 0.0,
       "recent_results": [
-        {
-          "win": true,
-          "start_time": 1796006419
-        },
         {
           "win": false,
           "start_time": 1796175620
@@ -1284,21 +1280,6 @@
         {
           "win": false,
           "start_time": 1796119732
-        }
-      ]
-    },
-    {
-      "hero_id": 71,
-      "name": "Spirit Breaker",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1796008454
         }
       ]
     }
