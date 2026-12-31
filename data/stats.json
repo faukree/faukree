@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:26:16.635328+00:00",
+  "updated_at": "2026-12-31T16:37:37.348331+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1265,21 +1265,6 @@
         {
           "win": false,
           "start_time": 1796175620
-        }
-      ]
-    },
-    {
-      "hero_id": 21,
-      "name": "Windranger",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1796119732
         }
       ]
     }
