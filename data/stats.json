@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:11:26.557564+00:00",
+  "updated_at": "2027-01-01T02:47:08.644566+00:00",
   "profile": {
     "account_id": 924159299,
     "personaname": "Jonathan Briley",
@@ -1237,38 +1237,7 @@
       "kda": 1.29
     }
   ],
-  "recent_heroes_30d": [
-    {
-      "hero_id": 110,
-      "name": "Phoenix",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "winrate": 100.0,
-      "recent_results": [
-        {
-          "win": true,
-          "start_time": 1796172955
-        }
-      ]
-    },
-    {
-      "hero_id": 85,
-      "name": "Undying",
-      "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "winrate": 0.0,
-      "recent_results": [
-        {
-          "win": false,
-          "start_time": 1796175620
-        }
-      ]
-    }
-  ],
+  "recent_heroes_30d": [],
   "processed_match_ids": [
     "9029431119",
     "9030008150",
